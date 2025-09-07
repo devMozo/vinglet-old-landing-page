@@ -1,0 +1,6 @@
+Sitemap: https://app.vinglet.com/api/sitemap/generate-sitemap
+
+User-agent: *
+Allow: /*
+
+Disallow: /api/*
